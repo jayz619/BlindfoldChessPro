@@ -15,39 +15,72 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="updated">Blindfold Chess Pro · Last updated: 7 July 2026</p>
+  <p class="updated">Blindfold Chess Pro · Last updated: 16 July 2026</p>
 
   <p>Blindfold Chess Pro ("the app") is a chess visualization training game for Android. This
   policy explains what data the app handles and why. Short version: the game itself runs on your
-  device; an optional account backs up your progress; ads are served by Google AdMob.</p>
+  device; an optional account backs up your progress and unlocks online play; ads are served by
+  Google AdMob; an optional subscription is billed by Google Play.</p>
 
   <h2>Data we collect</h2>
   <p><b>Without an account:</b> nothing personal. Your training progress (XP, streaks, level
-  stars) is stored only on your device.</p>
+  stars) is stored only on your device. Cloud backup, the leaderboard and online play are
+  unavailable until you sign in.</p>
+
   <p><b>If you sign in</b> (optional, via Google or email/password through Google Firebase
   Authentication): we store your email address, display name, and your game progress in Google
-  Cloud Firestore so it can be restored across devices. Your progress data is linked to your
+  Cloud Firestore so it can be restored across devices. Your saved progress is linked to your
   account and readable only by you.</p>
+
+  <p><b>Weekly leaderboard:</b> while you are signed in, your display name and the XP you earned
+  during the current week are published to a weekly leaderboard that other signed-in players can
+  read. Only you can write your own entry, and nothing else from your account is shared.</p>
+
+  <p><b>Online multiplayer:</b> online games are optional and require an account. When you play
+  online, your display name is shown to your opponent, and your moves, clock times and game
+  events are sent to our game server, which checks that every move is legal and relays it to your
+  opponent. The server confirms your identity using your Firebase sign-in token so that players
+  cannot impersonate one another. Match data is held in the server's memory only while the game
+  is in progress and for a short period afterwards, and is then discarded &mdash; we do not build
+  a long-term history of your online games. The app has no chat: players cannot send each other
+  free-form messages. Our game server is operated by us and hosted on Render.</p>
+
   <p><b>Advertising:</b> the app shows optional rewarded video ads served by Google AdMob. AdMob
   may collect device identifiers (such as the advertising ID), approximate location derived from
   IP address, and ad-interaction data to serve and measure ads. Where required by law, you will
   be asked for consent before personalized ads are shown. See
   <a href="https://policies.google.com/technologies/partner-sites">how Google uses data</a> and
-  the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+  the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Pro subscribers
+  are not shown ads.</p>
+
+  <p><b>Subscriptions:</b> the app offers an optional paid subscription ("Pro"). Payment is
+  processed by Google Play &mdash; we never see or store your card or payment details. We use
+  <a href="https://www.revenuecat.com/privacy">RevenueCat</a> to check whether your subscription
+  is active; RevenueCat receives your purchase and receipt information from Google Play together
+  with a pseudonymous identifier for your account.</p>
+
+  <p><b>Crash reporting:</b> the app uses Google Firebase Crashlytics to report crashes and
+  errors so we can fix them. A crash report includes your device model, operating system version,
+  app version, a diagnostic stack trace, and a Crashlytics installation identifier. It does not
+  include the contents of your games.</p>
 
   <h2>What we do NOT do</h2>
   <p>We do not sell your data. We do not collect contacts, precise location, photos, files,
-  microphone, or camera data. The app contains no third-party analytics SDKs.</p>
+  microphone, or camera data. Apart from the advertising, subscription and crash-reporting
+  services described above, the app contains no behavioural or marketing analytics SDKs.</p>
 
   <h2>Data deletion</h2>
   <p>You can delete your account and all cloud data at any time inside the app:
-  <b>Profile → Delete account &amp; all data</b>. This permanently removes your account and your
-  saved progress from our servers. You can also request deletion by email at the address below.</p>
+  <b>Profile &rarr; Delete account &amp; all data</b>. This permanently removes your account and
+  your saved progress from our servers. If you would also like your past weekly-leaderboard
+  entries removed, email us at the address below and we will remove them. You can also request
+  deletion entirely by email.</p>
 
   <h2>Data security &amp; retention</h2>
   <p>Account and progress data are stored in Google Firebase (Google Cloud) and encrypted in
-  transit. Progress data is kept until you delete your account. Local device data is removed when
-  you uninstall the app.</p>
+  transit. Progress data is kept until you delete your account. Online match data exists only for
+  the duration of the game, as described above. Local device data is removed when you uninstall
+  the app.</p>
 
   <h2>Children</h2>
   <p>The app is not directed at children under 13. We do not knowingly collect personal
