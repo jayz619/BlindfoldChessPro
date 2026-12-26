@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy — Blindfold Chess Pro</title>
+  <title>Privacy Policy | Blindfold Chess Pro</title>
   <style>
     body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #f6eee4; color: #2b241e; margin: 0; padding: 2rem 1.25rem 4rem; line-height: 1.65; }
     main { max-width: 720px; margin: 0 auto; }
@@ -15,53 +15,127 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="updated">Blindfold Chess Pro · Last updated: 16 August 2026</p>
+  <p class="updated">Blindfold Chess Pro · Last updated: 26 December 2026</p>
 
-  <p>Blindfold Chess Pro ("the app") is a chess visualization training game for Android. This
-  policy explains what data the app handles and why. Short version: the game itself runs on your
-  device; an optional account backs up your progress; ads are served by Google AdMob.</p>
+  <p>Blindfold Chess Pro ("the app") is a chess training game for Android. This policy says what
+  data the app handles and why. In short: you can play without an account. An account is optional
+  and saves your progress online. Ads come from Google AdMob. We measure how the app is used, so
+  that we can see what is too hard or broken. The app's screen is recorded only if you said yes to
+  that.</p>
+  <p>Some parts below are only about newer versions of the app. You can tell by the row "Share how I
+  use the app". It is in the app under Profile or, if your app has no Profile tab, under Settings. If
+  you do not find this row, these parts are not about your app. There is one exception: in the EEA, the
+  UK and Switzerland newer versions do not have this row, because they do not measure at all.</p>
 
   <h2>Data we collect</h2>
-  <p><b>Without an account:</b> nothing personal. Your training progress (XP, streaks, level
-  stars) is stored only on your device.</p>
-  <p><b>If you sign in</b> (optional, via Google or email/password through Google Firebase
-  Authentication): we store your email address, display name, and your game progress in Google
-  Cloud Firestore so it can be restored across devices. Your progress data is linked to your
-  account and readable only by you.</p>
-  <p><b>Advertising:</b> the app shows optional rewarded video ads served by Google AdMob. AdMob
-  may collect device identifiers (such as the advertising ID), approximate location derived from
-  IP address, and ad-interaction data to serve and measure ads. Where required by law, you will
-  be asked for consent before personalized ads are shown. See
+  <p><b>Without an account:</b> we do not ask for your name or email. Your progress (XP, streaks,
+  level stars) is stored only on your phone. The app still sends the data for ads, measuring,
+  crash reports and purchases described below.</p>
+  <p><b>If you sign in</b> (optional, with Google or with email and password, through Google
+  Firebase Authentication): Firebase stores your email address and, if you sign in with Google,
+  the name and picture of your Google account. Your progress, your player name and the game reviews you saved
+  are stored in Google Cloud Firestore, so that you get them back on another phone. Other players
+  cannot see this save.</p>
+  <p><b>What other players see:</b> your player name and your XP of the week are in the league,
+  which every signed-in player can see. People you play online see your player name, too. You
+  choose this name yourself. It does not have to be your real name.</p>
+  <p><b>Online games:</b> they run on our own game server, which is hosted by Cloudflare. It gets your
+  account ID, your player name, your moves and, like every website, your IP address. A game is deleted
+  there about 10 minutes after it ends. Cloudflare can keep older copies of the stored games for up to
+  30 days. The server also writes a log. There are no names and no account IDs in it.</p>
+  <p><b>Games from chess.com or lichess:</b> if you type in your name there to load your games, the
+  app asks that site for them. The site gets the name you typed and your IP address.</p>
+  <p><b>Advertising:</b> the app shows videos that you can choose to watch for a reward, and
+  full-screen ads between games. They come from Google AdMob. AdMob may collect device identifiers
+  (such as the advertising ID), approximate location derived from IP address, and ad-interaction
+  data to serve and measure ads. Where the law requires it, you are asked before personalized ads
+  are shown. If your app has the row "Ad privacy choices" (under Profile or Settings), you can
+  change your answer there at any time. See
   <a href="https://policies.google.com/technologies/partner-sites">how Google uses data</a> and
   the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
-
-  <p><b>Analytics:</b> the app uses Google Analytics for Firebase to understand how the app is
-  used in aggregate — for example how many people open it, how long sessions last, and how many
-  return. This collects app-interaction events, a device identifier (such as the app instance ID
-  and, where available, the advertising ID), device and operating-system details, and approximate
-  location derived from IP address. It is used to improve the app; it is not used to identify you
-  personally and it is never sold. The same
-  <a href="https://policies.google.com/technologies/partner-sites">how Google uses data</a> and
-  <a href="https://policies.google.com/privacy">Google Privacy Policy</a> links above apply.</p>
+  <p><b>Measuring with Google Analytics:</b> the app uses Google Analytics for Firebase to
+  understand how it is used, for example how many people open it, which pages they see, which games
+  they start and finish, and how many come back. This collects app-interaction events, a device
+  identifier (the app instance ID and, where available, the advertising ID), device and Android
+  details, and approximate location derived from IP address. If you are signed in, some versions of
+  the app also send the ID of your account. That is a random code, not your name or email. We use
+  all this to improve the app and to see whether our own ads work. We do not use it to find out who
+  you are, and we never sell it. The two Google links above apply here as well.</p>
+  <p><b>Measuring with PostHog (newer versions):</b> if your app has the row "Share how I use the
+  app", it also sends usage data to PostHog, a company that works for us and stores the data in the
+  United States. PostHog gets:</p>
+  <ul>
+    <li>the pages you open, what you tap, where on a page you tap, and how long you stay</li>
+    <li>the games you start and finish and how they went, your chess level, your streak</li>
+    <li>whether you have Pro, what you bought in the app, and when an ad was shown</li>
+    <li>whether you signed in with Google or with email, the time of your reminder, and whether
+    notifications are allowed</li>
+    <li>errors in the app</li>
+    <li>your phone model, memory size, and the versions of Android, of its built-in browser and of this
+    app</li>
+    <li>how many days ago you installed the app, how often you opened it, and which of its two looks
+    you have</li>
+    <li>a random number that the app makes for this on your phone</li>
+  </ul>
+  <p>PostHog does not get your name, your email address, your account ID, your advertising ID or
+  your location, and we have set it to throw away IP addresses. We do not use it for advertising.
+  You can switch this off: turn off "Share how I use the app". Then the app sends
+  nothing more to PostHog or Google Analytics, deletes what was still waiting on the phone, and
+  forgets the random number. Crash reports and ads do not belong to this switch.</p>
+  <p><b>Screen recordings (newer versions, only if you say yes):</b> the app may ask you once if we
+  can record how you play. Only after a yes does it record its own screen while you use it: the
+  pages, your taps and your moves. We look at this to find what is too hard or broken. What you
+  type, your email address and your password are left out. Other apps, your camera and your
+  microphone are never recorded. PostHog keeps the recordings for 30 days. Only people who are 18
+  or older may say yes. You can stop at any time: turn off "Record how I play", in the same place.</p>
+  <p><b>Crash reports:</b> Google Firebase Crashlytics tells us when the app breaks. It gets the
+  error, the place in our code, the page that was open, your phone model and Android version, and an
+  ID made for this installation of the app.</p>
+  <p><b>Purchases:</b> Google Play takes the payment. RevenueCat, a company that works for us, checks
+  purchases, so that you get what you paid for on every phone. It gets what you bought and an ID: a
+  random one, or the ID of your account if you are signed in.</p>
+  <p><b>In the EEA, the UK and Switzerland:</b> newer versions of the app do not measure at all.
+  They send nothing to Google Analytics or PostHog, send no crash reports and record no screens. The
+  app looks at the time zone and the region of your phone for this.</p>
 
   <h2>What we do NOT do</h2>
   <p>We do not sell your data. We do not collect contacts, precise location, photos, files,
-  microphone, or camera data. Analytics is limited to Google Analytics for Firebase, described
-  above — there are no other third-party analytics or tracking SDKs in the app.</p>
+  microphone, or camera data.</p>
 
   <h2>Data deletion</h2>
-  <p>You can delete your account and all cloud data at any time inside the app:
-  <b>Profile → Delete account &amp; all data</b>. This permanently removes your account and your
-  saved progress from our servers. You can also request deletion by email at the address below.</p>
+  <p>You can delete your account at any time inside the app: open your profile and tap
+  <b>Delete account and all data</b> (in some versions <b>Delete account &amp; all data</b>). This removes your sign-in, your saved progress, your player
+  name and your places in the league. The page
+  <a href="delete-account.html">Delete your account</a> shows the steps and says what other services
+  keep.</p>
+  <p>The usage data at PostHog has no name on it, so we can only find yours with the random number.
+  The app shows it as "Your random number", right under "Share how I use the app". Tap Copy, or hold
+  your finger on the number to copy it. Send it to the address below, and we delete by hand what
+  PostHog has for it, recordings included. Do this before you turn the switch off or uninstall the
+  app, because then the number is gone.</p>
 
   <h2>Data security &amp; retention</h2>
-  <p>Account and progress data are stored in Google Firebase (Google Cloud) and encrypted in
-  transit. Progress data is kept until you delete your account. Local device data is removed when
-  you uninstall the app.</p>
+  <p>Data is encrypted on its way from the app to these services. This is how long it is kept:</p>
+  <ul>
+    <li>Account and progress: until you delete your account. Google removes the sign-in data from its
+    backups within 180 days after that.</li>
+    <li>Google Analytics: data about one phone for 14 months at most after you last used the app.
+    Totals that say nothing about one person stay.</li>
+    <li>PostHog: usage data for one year, the points where people tapped for 90 days, recordings for
+    30 days. Copies in backups go later.</li>
+    <li>Crash reports: about 90 days.</li>
+    <li>Purchases: Google Play and RevenueCat keep them as proof of what was paid.</li>
+    <li>Data on your phone: until you uninstall the app.</li>
+  </ul>
+
+  <h2>Your choices</h2>
+  <p>Newer versions of the app have the switches described above. You can also ask us what data we
+  have about you, and ask us to correct or delete it. Write to the address below.</p>
 
   <h2>Children</h2>
   <p>The app is not directed at children under 13. We do not knowingly collect personal
-  information from children under 13.</p>
+  information from children under 13. Screen recordings are only for people who are 18 or older. If
+  you think a child gave us data or was recorded, write to us and we delete it.</p>
 
   <h2>Changes</h2>
   <p>If this policy changes, the updated version will be posted at this address with a new date.</p>
@@ -70,10 +144,10 @@
   <p>Blindfold Chess Pro is developed, published and operated by
   <b>Aurel Interactive</b>, which is the merchant of record for this application.</p>
   <p><b>Products and services sold:</b> the app is free to download. It offers optional
-  digital in-app products only — no physical goods are sold or shipped:</p>
+  digital in-app products only. No physical goods are sold or shipped:</p>
   <ul>
     <li><b>Pro subscription</b> (auto-renewing, monthly or annual): unlocks all 18 training
-    modes instantly, removes all advertising, and provides unlimited hints, unlimited free
+    modes instantly, removes all advertising, and provides free hints, unlimited free
     peeks during blindfold games, and unlimited engine game analysis.</li>
     <li><b>Pawns</b> (one-time, consumable): in-app virtual currency used inside the app to
     buy hints, revives, peeks, streak freezes, Focus refills and collectible avatars.</li>
