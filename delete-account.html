@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Delete Your Account — Blindfold Chess Pro</title>
+  <title>Delete Your Account | Blindfold Chess Pro</title>
   <style>
     body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #f6eee4; color: #2b241e; margin: 0; padding: 2rem 1.25rem 4rem; line-height: 1.65; }
     main { max-width: 720px; margin: 0 auto; }
     h1 { font-size: 1.8rem; } h2 { font-size: 1.15rem; margin-top: 2rem; }
     a { color: #e8590c; }
-    ol li { margin-bottom: .4rem; }
+    li { margin-bottom: .4rem; }
     .box { background: #fffcf8; border: 1px solid #eadfd2; border-radius: 14px; padding: 1rem 1.25rem; }
   </style>
 </head>
@@ -17,31 +17,61 @@
 <main>
   <h1>Delete your Blindfold Chess Pro account</h1>
 
-  <p>You can permanently delete your Blindfold Chess Pro account and all data associated with
-  it at any time, directly inside the app:</p>
+  <p>You can delete your Blindfold Chess Pro account at any time, directly inside the app:</p>
 
   <div class="box">
     <ol>
-      <li>Open <b>Blindfold Chess Pro</b> on your device</li>
-      <li>Go to the <b>Profile</b> tab (bottom right)</li>
-      <li>Scroll to the account section and tap <b>"Delete account &amp; all data"</b></li>
-      <li>Confirm twice. Deletion is immediate and permanent.</li>
+      <li>Open <b>Blindfold Chess Pro</b> on your phone and stay online</li>
+      <li>Open the <b>Profile</b> tab at the bottom right. If your app has no such tab: open
+      <b>You</b>, tap the gear for <b>Settings</b>, then <b>Your account</b></li>
+      <li>Tap <b>Delete account and all data</b> (in some versions <b>Delete account &amp; all
+      data</b>)</li>
+      <li>Confirm twice. The account is deleted at once and cannot be brought back.</li>
     </ol>
   </div>
 
   <h2>What gets deleted</h2>
-  <p>Everything: your account (email address and display name held by Google Firebase
-  Authentication) and your entire cloud save (XP, streaks, level stars, game records). Nothing
-  is retained after deletion. There is no additional retention period.</p>
+  <ul>
+    <li>Your sign-in at Google Firebase Authentication: your email address and, if you used
+    Google, the name and picture of your Google account. Google removes this from its backups within
+    180 days.</li>
+    <li>Your cloud save: XP, streaks, level stars, pawns, game records and saved game reviews.</li>
+    <li>Your player name and your places in the league.</li>
+  </ul>
 
   <h2>What is kept</h2>
-  <p>Nothing tied to your identity. Anonymous training progress stored only on your own device
-  is unaffected by account deletion and is removed when you uninstall the app.</p>
+  <ul>
+    <li><b>Purchases:</b> Google Play and RevenueCat keep a record of what was paid. RevenueCat keeps
+    it under the ID of your account, which is a random code. Write to us if you want this record
+    deleted, too. A subscription does not end when you delete the account: cancel it in Google
+    Play.</li>
+    <li><b>Google Analytics:</b> usage data without your name and email. Some versions of the app also
+    sent the ID of your account. Data about one phone is deleted 14 months at most after you last used
+    the app.</li>
+    <li><b>Crash reports:</b> without your name and email. They are deleted after about 90 days.</li>
+    <li><b>Ads:</b> what Google AdMob knows belongs to the advertising ID of your phone and not to
+    your account. You can delete this ID in the settings of Android, under Google, Ads.</li>
+    <li><b>PostHog (newer versions of the app):</b> usage data and, if you said yes to them, screen
+    recordings. They belong to a random number on your phone and not to your account, so deleting the
+    account does not delete them. They are deleted after one year (usage data), 90 days (the points
+    where people tapped) and 30 days (recordings). To have them deleted earlier, see below.</li>
+    <li><b>Your phone:</b> what the app stored on the phone itself is removed when you uninstall
+    it.</li>
+  </ul>
+
+  <h2>Delete the usage data, too</h2>
+  <p>You can ask for this with or without an account. It works if your app has the row "Share how I
+  use the app", under Profile or under Settings. Right under it the app shows "Your random number". Tap
+  Copy, or hold your finger on the number to copy it. Send us this number before you turn the switch
+  off or uninstall the app, because then the number is gone and nobody can find your data any more. We delete by hand what PostHog has for this number: the usage data and the
+  recordings. PostHog needs some weeks to clear it everywhere, and copies in its backups go
+  later. The points where people tapped cannot be deleted one by one. They go after 90
+  days.</p>
 
   <h2>Can't access the app?</h2>
   <p>Email a deletion request to
   <a href="mailto:jason.crasto3@gmail.com?subject=Blindfold%20Chess%20Pro%20account%20deletion">jason.crasto3@gmail.com</a>
-  from the email address of the account, and it will be deleted for you.</p>
+  from the email address of the account, and we delete it for you.</p>
 
   <p><a href="./">Privacy policy</a></p>
 </main>
