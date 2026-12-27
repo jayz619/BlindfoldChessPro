@@ -15,9 +15,9 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="updated">Blindfold Chess Pro · Last updated: 26 December 2026</p>
+  <p class="updated">Blindfold Chess Pro · Last updated: 27 December 2026</p>
 
-  <p>Blindfold Chess Pro ("the app") is a chess training game for Android. This policy says what
+  <p>Blindfold Chess Pro ("the app") is a chess training game for Android and iPhone. This policy says what
   data the app handles and why. In short: you can play without an account. An account is optional
   and saves your progress online. Ads come from Google AdMob. We measure how the app is used, so
   that we can see what is too hard or broken. The app's screen is recorded only if you said yes to
@@ -27,11 +27,28 @@
   you do not find this row, these parts are not about your app. There is one exception: in the EEA, the
   UK and Switzerland newer versions do not have this row, because they do not measure at all.</p>
 
+  <h2>On the iPhone</h2>
+  <p>Everything on this page is true for the iPhone app too, with these differences:</p>
+  <ul>
+    <li>The app counts how it is used only after you said yes. It asks you once. You can change your
+    answer at any time in the settings, in the row "Share how I use the app". In the EEA, the UK and
+    Switzerland it does not count and does not ask.</li>
+    <li>Only Google Analytics counts there. The iPhone app sends nothing to PostHog and records no
+    screens.</li>
+    <li>We ask Google only for ads that are not personal. The app does not ask for permission to track
+    you, so it cannot read Apple's advertising ID. In the settings you can report an ad.</li>
+    <li>You can sign in with Apple. Then Firebase stores the email address Apple gives us. If you
+    choose "Hide My Email", that is an address made by Apple, and we never see your own.</li>
+    <li>Apple takes the payments, not Google.</li>
+    <li>You can hide the name of another player. The list of hidden names is part of your own settings.
+    Other players cannot see it.</li>
+  </ul>
+
   <h2>Data we collect</h2>
   <p><b>Without an account:</b> we do not ask for your name or email. Your progress (XP, streaks,
   level stars) is stored only on your phone. The app still sends the data for ads, measuring,
   crash reports and purchases described below.</p>
-  <p><b>If you sign in</b> (optional, with Google or with email and password, through Google
+  <p><b>If you sign in</b> (optional, with Google, with Apple on the iPhone, or with email and password, through Google
   Firebase Authentication): Firebase stores your email address and, if you sign in with Google,
   the name and picture of your Google account. Your progress, your player name and the game reviews you saved
   are stored in Google Cloud Firestore, so that you get them back on another phone. Other players
@@ -57,11 +74,11 @@
   understand how it is used, for example how many people open it, which pages they see, which games
   they start and finish, and how many come back. This collects app-interaction events, a device
   identifier (the app instance ID and, where available, the advertising ID), device and Android
-  details, and approximate location derived from IP address. If you are signed in, some versions of
+  or iPhone details, and approximate location derived from IP address. If you are signed in, some versions of
   the app also send the ID of your account. That is a random code, not your name or email. We use
   all this to improve the app and to see whether our own ads work. We do not use it to find out who
   you are, and we never sell it. The two Google links above apply here as well.</p>
-  <p><b>Measuring with PostHog (newer versions):</b> if your app has the row "Share how I use the
+  <p><b>Measuring with PostHog (newer versions for Android):</b> if your app has the row "Share how I use the
   app", it also sends usage data to PostHog, a company that works for us and stores the data in the
   United States. PostHog gets:</p>
   <ul>
@@ -82,16 +99,16 @@
   You can switch this off: turn off "Share how I use the app". Then the app sends
   nothing more to PostHog or Google Analytics, deletes what was still waiting on the phone, and
   forgets the random number. Crash reports and ads do not belong to this switch.</p>
-  <p><b>Screen recordings (newer versions, only if you say yes):</b> the app may ask you once if we
+  <p><b>Screen recordings (newer versions for Android, only if you say yes):</b> the app may ask you once if we
   can record how you play. Only after a yes does it record its own screen while you use it: the
   pages, your taps and your moves. We look at this to find what is too hard or broken. What you
   type, your email address and your password are left out. Other apps, your camera and your
   microphone are never recorded. PostHog keeps the recordings for 30 days. Only people who are 18
   or older may say yes. You can stop at any time: turn off "Record how I play", in the same place.</p>
   <p><b>Crash reports:</b> Google Firebase Crashlytics tells us when the app breaks. It gets the
-  error, the place in our code, the page that was open, your phone model and Android version, and an
+  error, the place in our code, the page that was open, your phone model and the version of Android or iOS, and an
   ID made for this installation of the app.</p>
-  <p><b>Purchases:</b> Google Play takes the payment. RevenueCat, a company that works for us, checks
+  <p><b>Purchases:</b> Google Play takes the payment, on the iPhone Apple. RevenueCat, a company that works for us, checks
   purchases, so that you get what you paid for on every phone. It gets what you bought and an ID: a
   random one, or the ID of your account if you are signed in.</p>
   <p><b>In the EEA, the UK and Switzerland:</b> newer versions of the app do not measure at all.
@@ -109,7 +126,7 @@
   <a href="delete-account.html">Delete your account</a> shows the steps and says what other services
   keep.</p>
   <p>The usage data at PostHog has no name on it, so we can only find yours with the random number.
-  The app shows it as "Your random number", right under "Share how I use the app". Tap Copy, or hold
+  On Android the app shows it as "Your random number", right under "Share how I use the app". Tap Copy, or hold
   your finger on the number to copy it. Send it to the address below, and we delete by hand what
   PostHog has for it, recordings included. Do this before you turn the switch off or uninstall the
   app, because then the number is gone.</p>
@@ -124,7 +141,7 @@
     <li>PostHog: usage data for one year, the points where people tapped for 90 days, recordings for
     30 days. Copies in backups go later.</li>
     <li>Crash reports: about 90 days.</li>
-    <li>Purchases: Google Play and RevenueCat keep them as proof of what was paid.</li>
+    <li>Purchases: Google Play or Apple, and RevenueCat, keep them as proof of what was paid.</li>
     <li>Data on your phone: until you uninstall the app.</li>
   </ul>
 
@@ -146,17 +163,18 @@
   <p><b>Products and services sold:</b> the app is free to download. It offers optional
   digital in-app products only. No physical goods are sold or shipped:</p>
   <ul>
-    <li><b>Pro subscription</b> (auto-renewing, monthly or annual): unlocks all 18 training
-    modes instantly, removes all advertising, and provides free hints, unlimited free
-    peeks during blindfold games, and unlimited engine game analysis.</li>
+    <li><b>Pro subscription</b> (auto-renewing, monthly or annual): removes all
+    advertising and gives free hints, more boards, pieces and music, and other extras. The app
+    shows everything Pro has in your version before you buy it.</li>
     <li><b>Pawns</b> (one-time, consumable): in-app virtual currency used inside the app to
-    buy hints, revives, peeks, streak freezes, Focus refills and collectible avatars.</li>
+    buy hints, revives, peeks, streak freezes, collectible avatars and similar things in the app.</li>
   </ul>
   <p><b>Payment gateway:</b> all purchases are processed exclusively through
-  <b>Google Play Billing</b> inside the Google Play Store app. We do not collect, process or
+  <b>Google Play Billing</b> inside the Google Play Store app, or on the iPhone through Apple's
+  <b>In-App Purchase</b>. We do not collect, process or
   store card numbers, bank details or any other payment credentials ourselves, and we accept
   no payments through any other method or channel. Subscriptions are managed and cancelled
-  through your Google Play account.</p>
+  through your Google Play account or, on the iPhone, in the settings of your Apple account.</p>
 
   <h2>Contact</h2>
   <p>Aurel Interactive<br>
