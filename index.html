@@ -33,8 +33,9 @@
     <li>The app counts how it is used only after you said yes. It asks you once. You can change your
     answer at any time in the settings, in the row "Share how I use the app". In the EEA, the UK and
     Switzerland it does not count and does not ask.</li>
-    <li>Only Google Analytics counts there. The iPhone app sends nothing to PostHog and records no
-    screens.</li>
+    <li>Newer versions of the iPhone app send usage data to PostHog, too, and also only after you said
+    yes. They do not send where on a page you tap, and the iPhone app never records screens. If the
+    question in your app names only Google Analytics, your version sends nothing to PostHog.</li>
     <li>We ask Google only for ads that are not personal. The app does not ask for permission to track
     you, so it cannot read Apple's advertising ID. In the settings you can report an ad.</li>
     <li>You can sign in with Apple. Then Firebase stores the email address Apple gives us. If you
@@ -78,7 +79,7 @@
   the app also send the ID of your account. That is a random code, not your name or email. We use
   all this to improve the app and to see whether our own ads work. We do not use it to find out who
   you are, and we never sell it. The two Google links above apply here as well.</p>
-  <p><b>Measuring with PostHog (newer versions for Android):</b> if your app has the row "Share how I use the
+  <p><b>Measuring with PostHog (newer versions):</b> if your app has the row "Share how I use the
   app", it also sends usage data to PostHog, a company that works for us and stores the data in the
   United States. PostHog gets:</p>
   <ul>
@@ -89,7 +90,7 @@
     notifications are allowed</li>
     <li>errors in the app</li>
     <li>your phone model, memory size, and the versions of Android, of its built-in browser and of this
-    app</li>
+    app. From an iPhone only the versions of iOS and of this app</li>
     <li>how many days ago you installed the app, how often you opened it, and which of its two looks
     you have</li>
     <li>a random number that the app makes for this on your phone</li>
@@ -126,7 +127,7 @@
   <a href="delete-account.html">Delete your account</a> shows the steps and says what other services
   keep.</p>
   <p>The usage data at PostHog has no name on it, so we can only find yours with the random number.
-  On Android the app shows it as "Your random number", right under "Share how I use the app". Tap Copy, or hold
+  The app shows it as "Your random number", right under "Share how I use the app". Tap Copy, or hold
   your finger on the number to copy it. Send it to the address below, and we delete by hand what
   PostHog has for it, recordings included. Do this before you turn the switch off or uninstall the
   app, because then the number is gone.</p>
